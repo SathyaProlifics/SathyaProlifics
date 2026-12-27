@@ -1,10 +1,22 @@
 # Hi, I'm Sathya 👋
 
-### Forward Deployed Engineer · GenAI & Agentic AI · Cloud & Enterprise Integration
+### Cloud & Enterprise Integration · GenAI & Agentic AI · 
 
 I embed with enterprise clients to turn business problems into working GenAI and workflow-automation solutions, from rapid prototype to production. 16+ years of delivery in banking and financial services across **AWS**, **Java/Python**, and **IBM FileNet / Case Manager**, now focused on **multi-agent AI systems, MCP integrations and cloud-native platforms**.
 
 ---
+
+• Good experience in enterprise software development with expertise in Enterprise Content Management (ECM), Workflow Automation, Cloud Architecture, and AI/LLM Integration.
+
+• Advanced proficiency in AWS Cloud Services (EC2, S3, Lambda, CloudFormation, API Gateway, CloudWatch, CodePipeline, Route 53) with hands-on experience migrating and optimizing enterprise applications to cloud infrastructure.
+
+• Deep expertise in AI/Machine Learning: LLM integration, prompt engineering, multi-agent AI systems, RAG (Retrieval-Augmented Generation), vector databases, and generative AI applications. Experienced with frameworks like LangChain, CrewAI, and models including OpenAI GPT, Claude, and AWS Bedrock.
+
+• IBM FileNet and Case Manager Solutions Architect with proven ability to design and implement complex ECM solutions for enterprise content and workflow management.
+
+• Full-stack software development across Java, Spring Boot, microservices, RESTful APIs, and containerization technologies alongside cloud-native and AI-driven application development.
+
+• Agile/Scrum methodology expertise with strong track record leading distributed teams and delivery of mission-critical enterprise solutions.
 
 ## 🧠 What I build
 
