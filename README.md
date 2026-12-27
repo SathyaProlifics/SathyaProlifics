@@ -2,7 +2,7 @@
 
 ### Cloud & Enterprise Integration · GenAI & Agentic AI · 
 
-I embed with enterprise clients to turn business problems into working GenAI and workflow-automation solutions, from rapid prototype to production. 16+ years of delivery in banking and financial services across **AWS**, **Java/Python**, and **IBM FileNet / Case Manager**, now focused on **multi-agent AI systems, MCP integrations and cloud-native platforms**.
+I embed with enterprise clients to turn business problems into working GenAI and workflow-automation solutions, from rapid prototype to production. Good experience in banking and financial services across **AWS**, **Java/Python**, and **IBM FileNet / Case Manager**, now focused on **multi-agent AI systems, MCP integrations and cloud-native platforms**.
 
 ---
 
